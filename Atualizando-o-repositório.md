@@ -32,11 +32,12 @@ Para uma melhor organização a branch _main_ do projeto está protegida de _com
 
 Entretanto, as alterações a serem feitas no repositório remoto seguirão a seguinte hierarquia:
 
-1. Partindo da branch _develop_, crie uma nova branch para trabalhar na alteração que você vai implementar ao repositório. Para isso utilize o comando `git checkout -b <nome-da-branch>`
+1. Garanta que você está na branch correta (_develop_) com o comando `git checkout develop`.
+2. Partindo da branch _develop_, crie uma nova branch para trabalhar na alteração que você vai implementar ao repositório. Para isso utilize o comando `git checkout -b <nome-da-branch>`.
    > Nessa branch, recomendamos que siga sempre o seguinte padrão de nomenclatura: `feat-<nome-da-alteração>`.
-2. Criada a sua branch de trabalho, faça as alterações propostas e lembre-se, para uma melhor organização, **sempre crie uma pasta com o novo conteúdo a ser adicionado**, ao invés de simplesmente postá-lo no diretório raiz. **Exceto quando a alteração for em conteúdos já presentes no repositório**.
-3. Feitas as alterações, lembre-se de salvá-las como pontos na história através de _commits_ e você está pronto para enviar suas alterações para a branch _develop_.
-4. Para fazer este envio siga as instruções:
+3. Criada a sua branch de trabalho, faça as alterações propostas e lembre-se, para uma melhor organização, **sempre crie uma pasta com o novo conteúdo a ser adicionado**, ao invés de simplesmente postá-lo no diretório raiz. **Exceto quando a alteração for em conteúdos já presentes no repositório**.
+4. Feitas as alterações, lembre-se de salvá-las como pontos na história através de _commits_ e você está pronto para enviar suas alterações para a branch _develop_.
+5. Para fazer este envio siga as instruções:
 
    ```shell
     # Entre na branch develop
@@ -49,8 +50,8 @@ Entretanto, as alterações a serem feitas no repositório remoto seguirão a se
     $ git merge <nome-da-branch-de-trabalho>
    ```
 
-5. Salve as alterações feitas na branch _develop_ por meio de um _commit_.
-6. Salvas as alterações exclua a sua branch de trabalho da seguinte maneira:
+6. Salve as alterações feitas na branch _develop_ por meio de um _commit_.
+7. Salvas as alterações exclua a sua branch de trabalho da seguinte maneira:
    ```shell
     $ git branch -D <nome-da-branch>
    ```
