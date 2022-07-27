@@ -1,1 +1,1 @@
-[GTCOMP Repo](https://github.com/gtcomp/gtcomp) - [WhatsApp](https://chat.whatsapp.com/Haq6wPyAJ7f4uyN3Fedicl)<br>
+[GTCOMP Repo](https://github.com/gtcomp/gtcomp)
