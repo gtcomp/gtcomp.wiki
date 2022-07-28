@@ -1,3 +1,7 @@
+<div align="center">
+<img src="./assets/gtcomp_logo.png" width="500rem" />
+</div>
+
 ## Bem vindo ao GTCOMP Wiki!
 
 Aqui você encontrará uma série de informações sobre como utilizar o repositório da maneira correta.
