@@ -5,7 +5,8 @@
   - [[Protocolos e Transferência de Dados]]
   - [[Configurando o SSH]]
   - [[Primeiros Comandos]]
-- **[[Como Usar o Repositório]]**
-  - [[Atualizando o repositório]]
+- **[[Como usar o repositório]]**
+  - [[Apenas acessar o material]]
+  - [[Como contribuir com o repositório]]
   - [[Comunidade e Discussões]]
 - **[[Welcome Challenge]]**
