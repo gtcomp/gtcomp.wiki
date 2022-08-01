@@ -7,6 +7,6 @@
   - [[Primeiros Comandos]]
 - **[[Como usar o repositório]]**
   - [[Apenas acessar o material]]
-  - [[Como contribuir com o repositório]]
+  - [[Contribuir com o repositório]]
   - [[Comunidade e Discussões]]
 - **[[Welcome Challenge]]**
