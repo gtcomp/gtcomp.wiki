@@ -10,7 +10,7 @@ Comece por aqui: [[Quickstart]]
 
 ## Já domina o Git e Github?
 
-Confira como participar do repositório por aqui: [[Como Usar o Repositório]]
+Confira como participar do repositório por aqui: [[Como usar o repositório]]
 
 ## Já passou por todas as etapas anteriores?
 

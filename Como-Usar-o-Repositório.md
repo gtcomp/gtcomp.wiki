@@ -2,11 +2,12 @@ Este repositório foi pensado para que pudesse ser constantemente atualizado pel
 
 Para que isso seja feito de maneira organizada foram estabelecidas algumas regras e procedimentos explicados nos tópicos abaixo:
 
-- [[Atualizando o Repositório]]
+- [[Apenas acessar o material]]
+- [[Contribuir com o repositório]]
 - [[Comunidade e Discussões]]
 
 ---
 
 <div align="center">
-<<< [[Primeiros Comandos]] | [[Atualizando o Repositório]] >>>
+<<< [[Primeiros Comandos]] | [[Apenas acessar o material]] >>>
 </div>

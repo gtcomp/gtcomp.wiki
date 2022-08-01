@@ -1,4 +1,4 @@
-Esta seção trás um contexto geral sobre versionamento, Git e Github, além disso, um bônus sobre *Markdown*.
+Esta seção trás um contexto geral sobre versionamento, Git e Github, além disso, um bônus sobre _Markdown_.
 
 # **Versionamento com Git e Github**
 
@@ -278,5 +278,5 @@ markdown-flowchart.png)
 ---
 
 <div align="center">
-<<< [[Configurando o SSH]] | [[Como Usar o Repositório]] >>>
+<<< [[Configurando o SSH]] | [[Como usar o repositório]] >>>
 </div>
