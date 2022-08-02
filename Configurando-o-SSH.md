@@ -81,19 +81,19 @@ Explicadas as vantagens e motivos do uso do SSH, partiremos para como utilizá-l
    > O local do arquivo geralmente é o mesmo: `~/.ssh/id_ed25519.pub`
 2. Feita a cópia vá até seu perfil do Github e clique em configurações.
 
-   ![settings](https://user-images.githubusercontent.com/83987930/180056969-bfb65719-e157-4b42-be37-4dcdaf194be0.jpeg)
+   ![settings](assets/settings.png)
 
 3. Em seguida, clique na opção _SSH and GPG Keys_ na seção de _Access_.
 
-   ![ssh-gpg](https://user-images.githubusercontent.com/83987930/180058090-eb8df8ef-84e8-4359-9568-01f6b014df5a.jpeg)
+   ![ssh-gpg](assets/ssh-gpg.png)
 
 4. Clique no botão para adicionar uma nova chave.
 
-   ![new-key](https://user-images.githubusercontent.com/83987930/180058633-c3998abc-8101-4612-9eeb-6376a14f6b1f.jpeg)
+   ![new-key](assets/new-key.png)
 
 5. Por fim, preencha os campos na caixa de texto corretamente e clique em adicionar chave.
 
-   ![add-key](https://user-images.githubusercontent.com/83987930/180059071-92f20cff-d8f8-4512-a5bb-cca30987d4a6.jpeg)
+   ![add-key](assets/add-key.png)
 
 6. Agora é só confirmar a adição digitando sua senha do Github, caso for pedido e tudo já está pronto para utilização.
 
