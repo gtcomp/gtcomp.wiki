@@ -19,5 +19,5 @@ A aba discussões do repositório permite que os integrantes iniciem uma série 
 ---
 
 <div align="center">
-<<< [[Atualizando o Repositório]] | [[Welcome Challenge]] >>>
+<<< [[Contribuir com o repositório]] | [[Welcome Challenge]] >>>
 </div>

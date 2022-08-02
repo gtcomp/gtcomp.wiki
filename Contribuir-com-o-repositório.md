@@ -74,9 +74,9 @@ Feitas todas as alterações, agora é hora de colocá-las disponíveis no repos
    ```shell
    $ git push origin <nome-da-branch-de-trabalho>
    ```
-2. Volte no Github na página do seu reppositório vinculado a sua conta e abra um _Pull request_ clicando no botão que apareceu junto a um aviso na tela principal.
+2. Volte no Github na página do seu repositório vinculado a sua conta e abra um _Pull request_ clicando no botão que apareceu junto a um aviso na tela principal.
    ![pull-request](assets/pull-request.png)
-3. Você vai ser levado a uma página onde poderá colocar uma mensagem curta descrevendo suas alterações (indicado pela seta) e um comentário se necessário. Após isso, confira no canto superior esquerdo se a opção _base repository_ está selecionado como _gtcomp/gtcomp_. Se sim, basta clicar no botão _Create pull request_.
+3. Você vai ser levado a uma página onde poderá colocar uma mensagem curta descrevendo suas alterações (indicado pela seta) e um comentário se necessário. Após isso, confira no canto superior esquerdo se a opção _base repository_ está selecionado como **_gtcomp/gtcomp_**. Se sim, basta clicar no botão _Create pull request_.
    ![pull-request-edit](assets/pull-request-edit.png)
 4. Pronto suas alterações já foram enviadas e agora estão em análise.
    ![pull-request-show](assets/pull-request-show.png)
